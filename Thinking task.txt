@@ -1,0 +1,11 @@
+   
+
+----### Configuration
+- Creating fields
+- Creating workflows
+
+
+
+---### Coding
+- Apex triggers
+- Complex automation

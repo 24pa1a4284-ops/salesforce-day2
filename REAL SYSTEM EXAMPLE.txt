@@ -1,0 +1,14 @@
+     
+
+## Real System Example
+
+### App Name
+College Management App
+
+### Objects
+- Student
+- Faculty
+- Course
+
+### User Interaction
+Users manage student and course information.

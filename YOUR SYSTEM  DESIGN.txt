@@ -1,0 +1,22 @@
+    
+
+
+  ## System Design
+
+     ### System Name
+     College Management System
+
+        ### Objects
+          - Student
+          - Faculty
+          - Course
+          - Attendance
+
+          ### Features
+         - Manage student details
+         - Manage faculty details
+          - Track attendance
+           - Manage course information
+
+            ### User Interaction
+            Students and faculty can access and manage academic information.

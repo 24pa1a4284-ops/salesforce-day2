@@ -1,0 +1,13 @@
+    1) WHAT IS THE APP IN SALESFORCE
+
+    A)App is a collection of tabs and objects used for specific business work.
+
+
+    2)WHAT IS AN OBJECT
+  
+    A)App is a collection of tabs and objects used for specific business work.
+
+
+    3)WHAT IS A TAB
+
+    A)Tab helps users open and access objects easily.
